@@ -23,9 +23,7 @@ cask "luster" do
 
   caveats <<~EOS
     Luster is ad-hoc signed without Apple notarization.
-    If macOS Gatekeeper blocks the first launch, run:
+    If macOS Gatekeeper blocks the first launch, clear quarantine once:
       xattr -cr /Applications/Luster.app
-    Or install with:
-      brew install --cask --no-quarantine kevin123george/tap/luster
   EOS
 end

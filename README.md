@@ -6,10 +6,11 @@ Official Homebrew Cask tap for **[Luster](https://github.com/kevin123george/lust
 
 ```bash
 brew tap kevin123george/tap
-brew install --cask --no-quarantine kevin123george/tap/luster
+brew trust kevin123george/tap
+brew install --cask kevin123george/tap/luster
 ```
 
-*(On Homebrew 5+, if prompted about trusting a third-party tap, run `brew trust kevin123george/tap` first.)*
+*(Ad-hoc signed: if macOS Gatekeeper prompts on first launch, run `xattr -cr /Applications/Luster.app` once.)*
 
 ## Upgrade
 
