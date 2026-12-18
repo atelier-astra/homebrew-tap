@@ -1,13 +1,13 @@
 # Homebrew Tap for Luster
 
-Official Homebrew Cask tap for **[Luster](https://github.com/kevin123george/luster)** — a native macOS storage studio, Docker & local LLM pruner, app uninstaller, and live system monitor.
+Official Homebrew Cask tap for **[Luster](https://github.com/atelier-astra/luster)** — a native macOS storage studio, Docker & local LLM pruner, app uninstaller, and live system monitor.
 
 ## Install
 
 ```bash
-brew tap kevin123george/tap
-brew trust kevin123george/tap
-brew install --cask kevin123george/tap/luster
+brew tap atelier-astra/tap
+brew trust atelier-astra/tap
+brew install --cask atelier-astra/tap/luster
 ```
 
 *(Ad-hoc signed: if macOS Gatekeeper prompts on first launch, run `xattr -cr /Applications/Luster.app` once.)*

@@ -2,10 +2,10 @@ cask "luster" do
   version "3.1.0"
   sha256 "f2a9f12e89297bdcce5f2777647c747254da95925cc85ab0637e216235076ce4"
 
-  url "https://github.com/kevin123george/luster/releases/download/v#{version}/Luster-#{version}.dmg"
+  url "https://github.com/atelier-astra/luster/releases/download/v#{version}/Luster-#{version}.dmg"
   name "Luster"
   desc "Native macOS storage studio, Docker & local LLM pruner, active ports & live monitor"
-  homepage "https://kevin123george.github.io/luster/"
+  homepage "https://atelier-astra.github.io/luster/"
 
   livecheck do
     url :url
