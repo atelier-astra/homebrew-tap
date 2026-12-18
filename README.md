@@ -5,15 +5,11 @@ Official Homebrew Cask tap for **[Luster](https://github.com/kevin123george/lust
 ## Install
 
 ```bash
-brew install --cask kevin123george/tap/luster
-```
-
-Or tap first:
-
-```bash
 brew tap kevin123george/tap
-brew install --cask luster
+brew install --cask --no-quarantine kevin123george/tap/luster
 ```
+
+*(On Homebrew 5+, if prompted about trusting a third-party tap, run `brew trust kevin123george/tap` first.)*
 
 ## Upgrade
 

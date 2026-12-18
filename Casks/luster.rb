@@ -12,18 +12,20 @@ cask "luster" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Luster.app"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Luster.app"],
-                   sudo: false
-  end
 
   zap trash: [
     "~/Library/Application Support/Luster",
     "~/Library/Preferences/com.atelierastra.luster.plist",
   ]
+
+  caveats <<~EOS
+    Luster is ad-hoc signed without Apple notarization.
+    If macOS Gatekeeper blocks the first launch, run:
+      xattr -cr /Applications/Luster.app
+    Or install with:
+      brew install --cask --no-quarantine kevin123george/tap/luster
+  EOS
 end
