@@ -1,11 +1,11 @@
 cask "luster" do
-  version "3.0.0"
-  sha256 "6b3cb85549798c14f680f43f2a6e68df918b878d75a041a434c3cab9c82870f2"
+  version "3.1.0"
+  sha256 "f2a9f12e89297bdcce5f2777647c747254da95925cc85ab0637e216235076ce4"
 
   url "https://github.com/kevin123george/luster/releases/download/v#{version}/Luster-#{version}.dmg"
   name "Luster"
-  desc "Native macOS storage studio, Docker & local LLM pruner, and live system monitor"
-  homepage "https://github.com/kevin123george/luster"
+  desc "Native macOS storage studio, Docker & local LLM pruner, active ports & live monitor"
+  homepage "https://kevin123george.github.io/luster/"
 
   livecheck do
     url :url
