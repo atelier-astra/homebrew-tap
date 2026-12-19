@@ -1,6 +1,6 @@
 cask "luster" do
-  version "3.1.1"
-  sha256 "d1eac2fd55ce096cd4904c3f30dd9c87e66a8f240431f8e94333925d79e6fa25"
+  version "3.1.2"
+  sha256 "f14b3ce7833eb2494cb8726fd063351aad3092de354edce625268a90d1604903"
 
   url "https://github.com/atelier-astra/luster/releases/download/v#{version}/Luster-#{version}.dmg"
   name "Luster"
